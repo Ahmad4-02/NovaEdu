@@ -17,8 +17,8 @@ The platform provides centralized management of prospective students, applicatio
 ### 2. Document Management
 - Manage and organize student documents.
 - Validate submitted information and documents.
-- Track document statuses and updates in real time.
-- Integrate file storage capabilities.
+- Track document statuses through Supabase Realtime.
+- Store and manage files using Supabase Storage.
 
 ### 3. Financial Management
 - Manage financial operations related to student admissions.
@@ -29,15 +29,14 @@ The platform provides centralized management of prospective students, applicatio
 - Manage responsibilities through interactive dashboards.
 
 ### 5. Backend & API Development
-- Develop modular backend components using Node.js, Express.js, and TypeScript.
-- Build RESTful APIs for platform operations.
+- Support user authentication and login functionality.
 - Implement role-based access control (RBAC).
-- Integrate the backend with Supabase and PostgreSQL.
+- Integrate authentication workflows with the platform's backend.
 
 ### 6. Social Media Integration
-- Integrate Facebook, Instagram, and WhatsApp messaging using Meta Graph API.
+- Prepare integrations with Facebook, Instagram, and WhatsApp using Meta Graph API.
 - Centralize incoming messages into a unified inbox.
-- Use OAuth 2.0 for authentication and Webhooks for receiving real-time events.
+- Work with OAuth 2.0 and Webhooks for social media integration and event handling.
 
 ## Technologies Used
 
